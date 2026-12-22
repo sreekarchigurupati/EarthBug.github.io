@@ -13,6 +13,8 @@ module Reading
   # The shelves we pull; anything else on the account is ignored entirely.
   TRACKED_STATUSES = [CURRENTLY_READING, READ].freeze
 
+  SHELF_KEYS = %w[current read owned].freeze
+
   module_function
 
   # Turns raw Hardcover `user_books` rows into the shape _data/reading.json
@@ -64,6 +66,14 @@ module Reading
   # Drops the sort-only key so the committed JSON stays minimal.
   def present(entry)
     entry.reject { |key, value| SORT_ONLY_KEYS.include?(key) || value.nil? }
+  end
+
+  # True when two built payloads hold the exact same books on every shelf,
+  # ignoring the `updated` date stamp.
+  def same_shelves?(previous, current)
+    return false unless previous.is_a?(Hash) && current.is_a?(Hash)
+
+    SHELF_KEYS.all? { |key| previous[key] == current[key] }
   end
 
   # Renders a GraphQL introspection type reference as a readable name.

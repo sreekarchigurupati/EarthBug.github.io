@@ -105,4 +105,23 @@ class ReadingTest < Minitest::Test
     assert_empty result['current']
     assert_empty result['read']
   end
+
+  def test_same_shelves_ignores_updated_timestamp
+    rows = [
+      book('Now').merge('status_id' => 2),
+      book('Done').merge('status_id' => 3, 'last_read_date' => '2026-10-01')
+    ]
+    yesterday = Reading.build(rows, updated: '2026-12-21')
+    today = Reading.build(rows, updated: '2026-12-22')
+
+    assert Reading.same_shelves?(yesterday, today)
+  end
+
+  def test_same_shelves_detects_book_changes_and_missing_previous
+    a = Reading.build([book('One').merge('status_id' => 3)], updated: '2026-12-21')
+    b = Reading.build([book('Two').merge('status_id' => 3)], updated: '2026-12-22')
+
+    refute Reading.same_shelves?(a, b)
+    refute Reading.same_shelves?(nil, a)
+  end
 end

@@ -11,6 +11,16 @@ on:
   push:
     branches: ["master"]
 
+  # Allows Sync reading shelf to redeploy when _data/reading.json changes
+  # (pushes with GITHUB_TOKEN do not trigger `on: push` workflows)
+  workflow_call:
+    inputs:
+      ref:
+        description: "Git ref or SHA to build"
+        required: false
+        type: string
+        default: ""
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -33,13 +43,14 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Setup Ruby
-        # https://github.com/ruby/setup-ruby/releases/tag/v1.207.0
-        uses: ruby/setup-ruby@4a9ddd6f338a97768b8006bf671dfbad383215f4
         with:
-          ruby-version: '3.1.0' # Not needed with a .ruby-version file
+          ref: ${{ inputs.ref || github.sha }}
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
-          cache-version: 0 # Increment this number if you need to re-download cached gems
+          cache-version: 1 # Increment this number if you need to re-download cached gems
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5

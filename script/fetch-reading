@@ -124,7 +124,17 @@ if ARGV.include?('--dry-run')
   puts json
 else
   path = File.expand_path('../_data/reading.json', __dir__)
-  File.write(path, json)
-  warn "Wrote #{path} (#{payload['current'].length} current, " \
-       "#{payload['read'].length} read, #{payload['owned'].length} owned)"
+  existing = begin
+    JSON.parse(File.read(path)) if File.exist?(path)
+  rescue JSON::ParserError
+    nil
+  end
+
+  if Reading.same_shelves?(existing, payload)
+    warn 'No change to the reading shelf.'
+  else
+    File.write(path, json)
+    warn "Wrote #{path} (#{payload['current'].length} current, " \
+         "#{payload['read'].length} read, #{payload['owned'].length} owned)"
+  end
 end
