@@ -1,4 +1,4 @@
-.bmind{ --bm-panel:color-mix(in oklch, var(--bg) 88%, #fff); --bm-pos:#7fdca6;
+.bmind{ --bm-panel:rgba(15,19,28,.76); --bm-pos:#6ee7b7;
   color:var(--fg); font-family:var(--sans); max-width:var(--maxw); margin:0 auto; padding:0 var(--pad); }
 .bmind *{ box-sizing:border-box; }
 .bmind h1,.bmind h2{ font-family:var(--sans); letter-spacing:-.02em; line-height:1.04; }

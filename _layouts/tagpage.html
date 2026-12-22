@@ -1,14 +1,31 @@
 ---
 layout: default
 ---
-<div class="post">
-<h1>Tag: {{ page.title }}</h1>
-<ul>
-{% for post in page.posts %}
-  <li><a href="{{ post.url }}">{{ post.title }}</a> ({{ post.date | date_to_string }})<br>
-    {{ post.description }}
-  </li>
-{% endfor %}
-</ul>
+<div class="page-wide">
+  <section class="page-hero">
+    <div class="page-hero-main">
+      <p class="eyebrow">Tag Archive</p>
+      <h1>#{{ page.title | escape }}</h1>
+      <p class="lead">{{ page.posts | size }} {% if page.posts.size == 1 %}entry{% else %}entries{% endif %} tagged with {{ page.title | escape }}.</p>
+    </div>
+    <div class="page-hero-actions">
+      <a class="btn btn-sm" href="{{ '/tags/' | relative_url }}">All tags</a>
+      <a class="btn btn-sm" href="{{ '/archive/' | relative_url }}">All writing →</a>
+    </div>
+  </section>
+
+  <section class="band band--flush">
+    <ul class="entry-list">
+      {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+      {% for post in page.posts %}
+      <li class="entry-row">
+        <a href="{{ post.url | relative_url }}">
+          <span class="entry-date">{{ post.date | date: date_format }}</span>
+          <span class="entry-title">{{ post.title | escape }}</span>
+          <span class="entry-arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
 </div>
-<hr>

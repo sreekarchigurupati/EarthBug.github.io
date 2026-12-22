@@ -1,25 +1,15 @@
 ---
 layout: default
+title: Page Not Found
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 0 auto;
-    padding: clamp(140px, 22vh, 260px) var(--pad) 80px;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
+<div class="error-page">
+  <p class="error-code">Error 404</p>
+  <h1>Page not found.</h1>
+  <p>The page you requested doesn't exist or has moved.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="{{ '/' | relative_url }}">Back home →</a>
+    <a class="btn" href="{{ '/projects/' | relative_url }}">Projects</a>
+    <a class="btn" href="{{ '/archive/' | relative_url }}">Blog</a>
+  </div>
 </div>

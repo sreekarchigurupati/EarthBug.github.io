@@ -3,28 +3,27 @@ layout: compress
 ---
 
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: "en" }}">
-<link rel="shortcut icon" href="/favicon.png" type="image/png">
-<link rel="icon" href="/favicon.png" type="image/png">
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
 {%- include head.html -%}
 
 <body>
-  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <canvas class="ambient-field" id="ambient-field" aria-hidden="true"></canvas>
+  <div class="ambient-vignette" aria-hidden="true"></div>
 
   {%- include header.html -%}
 
-  <main class="page-content" aria-label="Content">
+  <main class="page-content" id="main-content" aria-label="Content">
     {{ content }}
   </main>
 
   {%- include footer.html -%}
 
-  <script src="/assets/js/header.js" defer></script>
-  <script src="/assets/js/cursor.js" defer></script>
-  <script src="/assets/js/clock.js" defer></script>
-  <script src="/assets/js/scroll-reveal.js" defer></script>
-  <script src="/assets/js/work-preview.js" defer></script>
-  <script src="/assets/js/github-repos.js" defer></script>
-  <script src="/assets/js/blog.js" defer></script>
+  <script src="{{ '/assets/js/tract-field.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/header.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/github-repos.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/blog.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/gallery-lightbox.js' | relative_url }}" defer></script>
 </body>
 </html>

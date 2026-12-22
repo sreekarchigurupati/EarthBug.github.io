@@ -2,24 +2,16 @@
 layout: default
 ---
 {%- if page.hide_title -%}
-{%- comment -%}
-  Wide pages (publications, projects, talks, news, now, cv, gallery, archives)
-  supply their own .about-hero / .about-section blocks that self-center at the
-  site width (--maxw). Don't wrap them in the narrow .post reading column.
-{%- endcomment -%}
-<div class="page-wide post-content">
+<div class="page-wide">
   {{ content }}
 </div>
 {%- else -%}
 <article class="post">
-
   <header class="post-header">
     <h1 class="post-title">{{ page.title | escape }}</h1>
   </header>
-
-  <div class="post-content">
+  <div class="post-body">
     {{ content }}
   </div>
-
 </article>
 {%- endif -%}

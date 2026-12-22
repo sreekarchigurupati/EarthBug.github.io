@@ -1,18 +1,22 @@
-<header class="site-header" data-hide-on-scroll>
-  <a class="site-title" rel="author" href="{{ "/" | relative_url }}">
-    <span class="st-label">{{ site.title | default: "Sreekar Chigurupati" | escape }}</span>
-  </a>
+<header class="site-header" data-header>
+  <div class="header-inner">
+    <a class="site-brand" rel="author" href="{{ '/' | relative_url }}">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">{{ site.title | default: "Sreekar Chigurupati" | escape }}</span>
+    </a>
 
-  <nav class="site-nav">
-    <input type="checkbox" id="nav-trigger" class="nav-trigger" />
-    <label for="nav-trigger" aria-label="Toggle navigation menu"><span class="menu-icon" aria-hidden="true"></span></label>
-    <div class="trigger">
-      {% assign current = page.url %}
-      {% for p in site.nav_pages %}
-        <a class="page-link {% if current contains p.first[1] and p.first[1] != '' %}is-active{% endif %}" href="{{ p.first[1] | relative_url }}">{{ p.first[0] | capitalize }}</a>
-      {% endfor %}
-    </div>
-  </nav>
-
-  <div class="tb-clock"><span id="loc">Bloomington, IN</span> · <span id="clock">— : —</span></div>
+    <nav class="site-nav" aria-label="Primary">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <div class="nav-links" id="primary-nav">
+        {% assign current = page.url %}
+        {% for p in site.nav_pages %}
+          {% assign slug = p.first[1] %}
+          {% assign href = '/' | append: slug | append: '/' %}
+          <a class="nav-link{% if current contains slug and slug != '' %} is-active{% endif %}" href="{{ href | relative_url }}"{% if current contains slug and slug != '' %} aria-current="page"{% endif %}>{{ p.first[0] | capitalize }}</a>
+        {% endfor %}
+      </div>
+    </nav>
+  </div>
 </header>

@@ -1,5 +1,5 @@
-.sucor{ --su-red:#e8635a; --su-blue:#5a9be8; --su-pos:#7fdca6;
-  --su-panel:color-mix(in oklch, var(--bg) 88%, #fff); --su-line:var(--line);
+.sucor{ --su-red:#fb7185; --su-blue:#60a5fa; --su-pos:#6ee7b7;
+  --su-panel:rgba(15,19,28,.76); --su-line:var(--line);
   color:var(--fg); font-family:var(--sans); max-width:var(--maxw); margin:0 auto; padding:0 var(--pad); }
 .sucor *{ box-sizing:border-box; }
 .sucor h1,.sucor h2{ font-family:var(--sans); letter-spacing:-.02em; line-height:1.04; }

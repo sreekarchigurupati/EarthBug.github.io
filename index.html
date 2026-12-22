@@ -1,79 +1,166 @@
 ---
-#
-# By default, content added below the "---" mark will appear in the home page
-# between the top bar and the list of recent posts.
-# To change the home page layout, edit the _layouts/home.html file.
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-#
 layout: home
 pagination:
   enabled: true
 ---
 
-<section class="about-section reveal">
-  <h2>A brief résumé in <em>plain language.</em></h2>
-  <div class="about">
+<section class="band">
+  <div class="band-head">
+    <h2>Selected builds</h2>
+    <a class="band-link" href="{{ '/projects/' | relative_url }}">All 9 projects →</a>
+  </div>
+
+  <div class="showcase-grid">
+    <a class="showcase-card" href="{{ '/sucor/' | relative_url }}">
+      <div class="showcase-media showcase-media--contain">
+        <span class="showcase-badge">arXiv 2026 · dMRI</span>
+        <img src="{{ '/assets/sucor/img/proof/corrected.webp' | relative_url }}" alt="SuCor diffusion MRI susceptibility distortion correction output" loading="eager">
+      </div>
+      <div class="showcase-body">
+        <div class="showcase-head">
+          <h3 class="showcase-title">SuCor</h3>
+          <span class="showcase-arrow" aria-hidden="true">↗</span>
+        </div>
+        <p class="showcase-desc">Parameter-free optimal-transport susceptibility distortion correction for diffusion and functional MRI—matching FSL TOPUP in ~12 seconds on a single CPU core.</p>
+        <div class="showcase-tags">
+          <span class="tag-pill">Optimal Transport</span>
+          <span class="tag-pill">MRI</span>
+          <span class="tag-pill">Interactive Demo</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="showcase-card" href="{{ '/bundlemind/' | relative_url }}">
+      <div class="showcase-media">
+        <span class="showcase-badge">BRAIN 2026 · On-Device</span>
+        <img src="{{ '/assets/bundlemind/poster.webp' | relative_url }}" alt="BundleMind natural-language white-matter tractography viewer" loading="eager">
+      </div>
+      <div class="showcase-body">
+        <div class="showcase-head">
+          <h3 class="showcase-title">BundleMind</h3>
+          <span class="showcase-arrow" aria-hidden="true">↗</span>
+        </div>
+        <p class="showcase-desc">Natural-language white-matter tractography selection running fully locally: ask for an anatomical pathway and render grounded streamlines without manual ROIs.</p>
+        <div class="showcase-tags">
+          <span class="tag-pill">Tractography</span>
+          <span class="tag-pill">Local LLM</span>
+          <span class="tag-pill">DIPY / FURY</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="showcase-card" href="{{ '/clairvoyant/' | relative_url }}">
+      <div class="showcase-media">
+        <span class="showcase-badge">v0.2.0 · Open Source</span>
+        <img src="{{ '/assets/clairvoyant/demo-poster.jpg' | relative_url }}" alt="Clairvoyant streaming a Claude Code session onto smart glasses" loading="eager">
+      </div>
+      <div class="showcase-body">
+        <div class="showcase-head">
+          <h3 class="showcase-title">Clairvoyant</h3>
+          <span class="showcase-arrow" aria-hidden="true">↗</span>
+        </div>
+        <p class="showcase-desc">Monitor and approve Claude Code tool permissions from smart glasses over a local LAN relay or Tailscale Funnel, while keeping credentials on your host.</p>
+        <div class="showcase-tags">
+          <span class="tag-pill">Android</span>
+          <span class="tag-pill">TypeScript</span>
+          <span class="tag-pill">Smart Glasses</span>
+        </div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="band">
+  <div class="band-head">
+    <h2>Research &amp; engineering</h2>
+    <span class="band-meta">Neuroscience × Machine Learning</span>
+  </div>
+
+  <div class="research-grid">
     <div>
-      <p class="lede">
-        I work at the intersection of <em>brains</em> and <em>backprop</em> — neuroimaging on one side, optimization on the other. Most days you'll catch me coaxing brain scans into tensors, watching a loss curve inch toward its minimum, or arguing with a model that refuses to converge before the next epoch. Most nights, classical fusion is playing somewhere in the background.
+      <p class="research-bio">
+        Most days I work between brain imaging physics and deep learning—turning raw diffusion MRI volumes into clean geometry, accelerating optimization with CUDA and Cython, and testing how neuroscience principles can make AI models generalize and remember better.
       </p>
-      <div class="tools">
-        <span>MRI</span><span>EEG</span><span>AI</span><span>RL</span><span>Bioinformatics</span>
-        <span>Optimization</span><span>Generative Models</span><span>Computer Vision</span>
-        <span>Python</span><span>PyTorch</span><span>CUDA</span>
-        <span>transformers</span><span>NumPy</span>
-        <span>Cython</span><span>C/C++</span>
+      <div class="stack-groups">
+        <div class="stack-row">
+          <span class="stack-label">Imaging</span>
+          <span class="stack-items">Diffusion MRI · fMRI · EEG · DIPY · FURY · Tractography</span>
+        </div>
+        <div class="stack-row">
+          <span class="stack-label">Modeling</span>
+          <span class="stack-items">Optimal Transport · Generative Models · Continual Learning · RL · LLMs</span>
+        </div>
+        <div class="stack-row">
+          <span class="stack-label">Systems</span>
+          <span class="stack-items">Python · PyTorch · CUDA · Cython · C/C++ · Rust · TypeScript</span>
+        </div>
       </div>
     </div>
-    <div class="about-thinking">
-      <div class="row">
-        <div class="n">N.01</div>
-        <div>
-          <h3>Medical imaging AI</h3>
-          <p>Susceptibility distortion correction and registration for diffusion MRI — style transfer, optimal transport, and CUDA kernels that turn hours into seconds.</p>
-        </div>
+
+    <div class="pillar-grid">
+      <div class="pillar-card">
+        <h3>Medical imaging AI</h3>
+        <p>Susceptibility distortion correction and nonrigid registration for diffusion MRI—combining optimal transport, style transfer, and fast native kernels.</p>
       </div>
-      <div class="row">
-        <div class="n">N.02</div>
-        <div>
-          <h3>Clinical language models</h3>
-          <p>BERT and Llama wrangling clinical notes into genomic phenotypes, retrieval to keep them honest, and replay tricks so they don't forget what they knew after finetunes.</p>
-        </div>
+      <div class="pillar-card">
+        <h3>Clinical &amp; scientific LLMs</h3>
+        <p>Extracting genomic phenotypes from clinical notes with retrieval-augmented BERT and Llama pipelines, plus experience replay to reduce catastrophic forgetting.</p>
       </div>
-      <div class="row">
-        <div class="n">N.03</div>
-        <div>
-          <h3>Generative & optimization methods</h3>
-          <p>CycleGANs, VAEs, and diffusion models conjuring synthetic medical images and optimal-transport methods that make correction faster and cleaner.</p>
-        </div>
+      <div class="pillar-card">
+        <h3>Generative &amp; optimization</h3>
+        <p>CycleGANs, VAEs, and diffusion models for synthetic medical imaging, alongside parameter-free optimization methods that trade hours for seconds.</p>
       </div>
-      <div class="row">
-        <div class="n">N.04</div>
-        <div>
-          <h3>Off the clock</h3>
-          <p>Food, photography, classical fusion on repeat. One day, a corgi.</p>
-        </div>
+      <div class="pillar-card">
+        <h3>Off the clock</h3>
+        <p>Photography, food worth traveling for, Indian classical fusion on repeat, and a running <a href="{{ '/reading/' | relative_url }}" style="color:var(--accent)">reading shelf</a> synced from Hardcover.</p>
       </div>
     </div>
   </div>
 </section>
 
-{% comment %}
-<section class="about-section reveal">
-  <h2>Off the <em>clock.</em></h2>
-  <ul class="about-list">
-    <li><strong>Food.</strong> I will travel for a good meal — the kind that comes with a story, a Michelin star, or a long wait at a hawker center.</li>
-    <li><strong>Music.</strong> Indian classical fusion on repeat, with frequent detours into jazz and whatever lo-fi the algorithm is pushing that week.</li>
-    <li><strong>Corgis.</strong> One day. Until then, YouTube is doing heroic work. (Capybaras are a close second.)</li>
-    <li><strong>Photography.</strong> Landscapes, hidden stairwells, golden-hour anything. That cover shot was taken at <em>Gandikota</em> — India's quieter Grand Canyon.</li>
-    <li><strong>Memes.</strong> A second, unpaid research program.</li>
-  </ul>
-</section>
-{% endcomment %}
+<section class="band">
+  <div class="band-head">
+    <h2>Selected publications</h2>
+    <a class="band-link" href="{{ '/publications/' | relative_url }}">Full list →</a>
+  </div>
 
-<section class="about-section reveal about-cover-wrap">
-  <img src="/assets/cover.jpg" alt="Gandikota" class="about-cover">
-  {% comment %}
-  <p class="about-caption">నేడు జీవించు — Gandikota, Andhra Pradesh. <code>14.8149°N, 78.2863°E</code></p>
-  {% endcomment %}
+  <div class="pub-list">
+    <article class="pub-card">
+      <div>
+        <span class="pub-venue-badge">arXiv Preprint · 2026</span>
+        <h3 class="pub-title">SuCor: Susceptibility Distortion Correction via Parameter-Free and Self-Regularized Optimal Transport</h3>
+        <p class="pub-authors"><strong>S. Chigurupati</strong>, E. Garyfallidis</p>
+        <p class="pub-summary">Parameter-free optimal-transport distortion correction for diffusion MRI—matching FSL TOPUP accuracy in ~12 seconds on a single CPU core.</p>
+      </div>
+      <div class="pub-links">
+        <a href="https://arxiv.org/pdf/2603.16758" target="_blank" rel="noopener">PDF</a>
+        <a href="https://arxiv.org/abs/2603.16758" target="_blank" rel="noopener">arXiv</a>
+        <a href="{{ '/sucor/' | relative_url }}">Demo</a>
+      </div>
+    </article>
+
+    <article class="pub-card">
+      <div>
+        <span class="pub-venue-badge pub-venue-badge--nature">Nature · 2026</span>
+        <h3 class="pub-title">Humanity's Last Exam: A benchmark of expert-level academic questions to assess AI capabilities</h3>
+        <p class="pub-authors">Center for AI Safety, Scale AI &amp; the HLE contributors (incl. <strong>S. Chigurupati</strong>)</p>
+        <p class="pub-summary"><em>Nature</em> 649, 1139–1146 (2026) · 2,500-question expert-level reasoning benchmark used to evaluate frontier AI models.</p>
+      </div>
+      <div class="pub-links">
+        <a href="https://www.nature.com/articles/s41586-025-09962-4" target="_blank" rel="noopener">Nature</a>
+        <a href="https://arxiv.org/abs/2501.14249" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://agi.safe.ai/" target="_blank" rel="noopener">Dataset</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band">
+  <figure class="field-photo">
+    <img src="{{ '/assets/cover.jpg' | relative_url }}" alt="Gandikota gorge in Andhra Pradesh at dusk" loading="lazy">
+    <figcaption>
+      <span>Gandikota, Andhra Pradesh</span>
+      <span>14.8149°N, 78.2863°E</span>
+    </figcaption>
+  </figure>
 </section>

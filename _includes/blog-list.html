@@ -1,8 +1,7 @@
-<!-- Self-contained blog index: category filter chips + reverse-chronological entries.
-     Filtering is progressive — with JS off, every post stays visible. -->
+<!-- Progressive blog index: category filter chips + reverse-chronological entries. -->
 {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
 
-<section class="blog reveal">
+<section class="blog">
   <nav class="blog-filters" aria-label="Filter posts by category">
     <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">
       All <span class="filter-count">{{ site.posts.size }}</span>

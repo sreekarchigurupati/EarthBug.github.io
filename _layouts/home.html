@@ -4,68 +4,78 @@ pagination:
   enabled: true
 ---
 
-<section class="home-hero" id="top">
-  <p class="home-eyebrow">
-    <span class="dot" aria-hidden="true">●</span>
-    PhD — Neuroscience × Artificial Intelligence
-  </p>
+<div class="shell">
+  <section class="hero" id="top">
+    <p class="hero-kicker">PhD Candidate · Neuroscience &amp; Intelligent Systems</p>
+    <h1 class="hero-title">Neuroimaging, optimal transport, and brain-inspired AI.</h1>
 
-  <h1 class="home-title">
-    <span class="line"><span style="--d:.05s">Closing the loop</span></span>
-    <span class="line"><span style="--d:.16s">between <em>brains &amp; machines.</em></span></span>
-  </h1>
-
-  <div class="home-intro reveal">
-    <p class="home-lede">
-        My work spans two sides of artificial intelligence — using AI to extract insight from <em>neuroimaging</em> data, and
-        building <em>AI &amp; learning models</em> on the principles of neuroscience.
-    </p>
-    <dl class="home-facts">
-      <div class="fact">
-        <dt>Based in</dt>
-        <dd>Bloomington, Indiana</dd>
+    <div class="hero-grid">
+      <div>
+        <p class="hero-lead">
+          I build fast physics-grounded algorithms for diffusion MRI and develop learning models informed by neuroscience—from 12-second susceptibility distortion correction to on-device tractography and clinical language systems.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="{{ '/projects/' | relative_url }}">Selected work →</a>
+          <a class="btn" href="{{ '/publications/' | relative_url }}">Publications</a>
+          <a class="btn" href="{{ '/cv/' | relative_url }}">CV</a>
+        </div>
       </div>
-      <div class="fact">
-        <dt>Currently</dt>
-        <dd><a href="{{ "/now/" | relative_url }}">Distortion correction in neuroimaging</a></dd>
+
+      <dl class="hero-specs">
+        <div class="hero-spec">
+          <dt>Affiliation</dt>
+          <dd><a href="https://grg.luddy.indiana.edu/team/sreekar_chigurupati.html" target="_blank" rel="noopener">Garyfallidis Research Group, Indiana University</a></dd>
+        </div>
+        <div class="hero-spec">
+          <dt>Now</dt>
+          <dd><a href="{{ '/now/' | relative_url }}">Language-guided tractography &amp; NeuroAI</a></dd>
+        </div>
+        <div class="hero-spec">
+          <dt>Location</dt>
+          <dd>Bloomington, Indiana</dd>
+        </div>
+        <div class="hero-spec">
+          <dt>Email</dt>
+          <dd><a href="mailto:chigurupatisreekar@gmail.com">chigurupatisreekar@gmail.com</a></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  {{ content }}
+
+  {%- if site.posts.size > 0 -%}
+  <section class="band">
+    <div class="band-head">
+      <h2>Recent writing</h2>
+      <a class="band-link" href="{{ '/archive/' | relative_url }}">All posts →</a>
+    </div>
+    <ul class="entry-list">
+      {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+      {%- for post in paginator.posts -%}
+      <li class="entry-row">
+        <a href="{{ post.url | relative_url }}">
+          <span class="entry-date">{{ post.date | date: date_format }}</span>
+          <span class="entry-title">{{ post.title | escape }}</span>
+          <span class="entry-arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      {%- endfor -%}
+    </ul>
+  </section>
+  {%- endif -%}
+
+  <section class="band">
+    <div class="closing-panel">
+      <div>
+        <h2>Get in touch</h2>
+        <p>Open to research collaborations in medical imaging, computational neuroscience, and machine learning systems.</p>
       </div>
-      <div class="fact">
-        <dt>Email</dt>
-        <dd><a href="mailto:chigurupatisreekar@gmail.com">chigurupatisreekar@gmail.com</a></dd>
+      <div class="closing-actions">
+        <a class="btn btn-primary" href="mailto:chigurupatisreekar@gmail.com">chigurupatisreekar@gmail.com</a>
+        <button type="button" class="btn" data-copy="chigurupatisreekar@gmail.com">Copy email</button>
+        <a class="btn" href="{{ '/contact/' | relative_url }}">All channels →</a>
       </div>
-    </dl>
-  </div>
-</section>
-
-{{ content }}
-
-{%- if site.posts.size > 0 -%}
-<section class="home-writing">
-  <div class="home-head">
-    <h2>Recent <em>writing</em></h2>
-    <a class="home-head-link" href="{{ "/archive/" | relative_url }}">All entries →</a>
-  </div>
-  <ul class="entry-list">
-    {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-    {%- for post in paginator.posts -%}
-    <li class="reveal">
-      <a href="{{ post.url | relative_url }}">
-        <span class="entry-date">{{ post.date | date: date_format }}</span>
-        <span class="entry-title">{{ post.title | escape }}</span>
-        <span class="entry-arrow" aria-hidden="true">→</span>
-      </a>
-    </li>
-    {%- endfor -%}
-  </ul>
-</section>
-{%- endif -%}
-
-<section class="home-contact" id="contact">
-  <h2>Let's <em>talk.</em></h2>
-  <a class="contact-mail" href="mailto:chigurupatisreekar@gmail.com">chigurupatisreekar@gmail.com&nbsp;→</a>
-  <nav class="contact-links">
-    <a href="https://github.com/sreekarchigurupati">GitHub ↗</a>
-    <a href="https://www.linkedin.com/in/sreekar-chigurupati">LinkedIn ↗</a>
-    <a href="{{ "/cv/" | relative_url }}">Curriculum Vitae →</a>
-  </nav>
-</section>
+    </div>
+  </section>
+</div>

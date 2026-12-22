@@ -1,5 +1,5 @@
-.clairvoyant{ --cv-allow:#7fdca6; --cv-deny:#e8635a;
-  --cv-panel:color-mix(in oklch, var(--bg) 88%, #fff); --cv-glass:oklch(0.12 0.01 75);
+.clairvoyant{ --cv-allow:#6ee7b7; --cv-deny:#fb7185;
+  --cv-panel:rgba(15,19,28,.76); --cv-glass:#090b10;
   color:var(--fg); font-family:var(--sans); max-width:var(--maxw); margin:0 auto; padding:0 var(--pad); }
 .clairvoyant *{ box-sizing:border-box; }
 .clairvoyant h1,.clairvoyant h2{ letter-spacing:-.02em; line-height:1.06; }

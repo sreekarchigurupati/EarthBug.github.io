@@ -5,35 +5,47 @@ permalink: /talks/
 hide_title: true
 ---
 
-<section class="about-hero reveal">
-  <h1 class="about-name"><em>Talks.</em></h1>
-  <p class="about-role">Selected presentations, lectures, and reading-group sessions</p>
+<section class="page-hero">
+  <div class="page-hero-main">
+    <p class="eyebrow">Speaking &amp; Workshops</p>
+    <h1>Talks</h1>
+    <p class="lead">Conference presentations, DIPY workshop sessions, and reading-group lectures.</p>
+  </div>
+  <div class="page-hero-actions">
+    <a class="btn" href="{{ '/publications/' | relative_url }}">Publications →</a>
+  </div>
 </section>
 
-<section class="section reveal">
-<div class="talks-list">
 {% assign talks_by_year = site.talks | sort: "date" | reverse | group_by_exp: "talk", "talk.date | date: '%Y'" %}
 {% for year in talks_by_year %}
+<section class="talks-year-group">
   <h2 class="talks-year">{{ year.name }}</h2>
-  {% for talk in year.items %}
-  <article class="pub-item talk-item">
-    {% if talk.image %}
-    <a class="talk-thumb" href="{{ talk.link.url | default: '#' }}"{% if talk.link.url contains '://' %} target="_blank" rel="noopener"{% endif %} aria-label="{{ talk.title | escape }}">
-      <img src="{{ site.url }}/assets/imgs/talks/{{ talk.image }}" alt="{{ talk.title | escape }}" loading="lazy" />
-    </a>
-    {% endif %}
-    <div class="talk-body">
-      <h3 class="pub-title">{{ talk.title }}</h3>
-      <p class="pub-venue"><em>{{ talk.location }}</em> · {{ talk.date | date: "%b %-d, %Y" }}</p>
-      {% if talk.description %}<p class="pub-authors">{{ talk.description }}</p>{% endif %}
-    </div>
-    {% if talk.link.url %}
-    <div class="pub-links">
-      <a href="{{ talk.link.url }}"{% if talk.link.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ talk.link.display | default: "Slides" }}</a>
-    </div>
-    {% endif %}
-  </article>
-  {% endfor %}
-{% endfor %}
-</div>
+  <div class="talks-grid">
+    {% for talk in year.items %}
+    <article class="talk-card{% unless talk.image %} talk-card--no-thumb{% endunless %}">
+      {% if talk.image %}
+      {% if talk.link.url %}
+      <a class="talk-thumb" href="{{ talk.link.url }}"{% if talk.link.url contains '://' %} target="_blank" rel="noopener"{% endif %} aria-label="{{ talk.title | escape }}">
+        <img src="{{ '/assets/imgs/talks/' | append: talk.image | relative_url }}" alt="{{ talk.title | escape }}" loading="lazy" />
+      </a>
+      {% else %}
+      <div class="talk-thumb">
+        <img src="{{ '/assets/imgs/talks/' | append: talk.image | relative_url }}" alt="{{ talk.title | escape }}" loading="lazy" />
+      </div>
+      {% endif %}
+      {% endif %}
+      <div class="talk-body">
+        <p class="talk-venue">{{ talk.location }} · {{ talk.date | date: "%b %-d, %Y" }}</p>
+        <h3 class="talk-title">{{ talk.title }}</h3>
+        {% if talk.description %}<p class="talk-desc">{{ talk.description }}</p>{% endif %}
+        {% if talk.link.url %}
+        <div class="talk-actions">
+          <a class="btn btn-sm" href="{{ talk.link.url }}"{% if talk.link.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ talk.link.display | default: "Slides" }}{% if talk.link.url contains '://' %} ↗{% endif %}</a>
+        </div>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
 </section>
+{% endfor %}

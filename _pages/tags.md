@@ -1,15 +1,20 @@
 ---
 layout: page
-title: Blog
+title: Tags
 permalink: /tags/
+hide_title: true
 ---
- <!-- Archives are sorted by newest first. -->
 
-<nav class="menu archives text-center" aria-label="browse archives">
-  <strong aria-hidden="true">Browse archives by:</strong>
-  <a href="/archive">year</a>
-  <a href="/categories">category</a>
-  <a href="/tags" class="active" aria-current="page">tag</a>
-</nav>
+<section class="page-hero">
+  <div class="page-hero-main">
+    <p class="eyebrow">Blog Index</p>
+    <h1>Tags</h1>
+    <p class="lead">Posts grouped by topic tag.</p>
+  </div>
+  <div class="page-hero-actions">
+    <a class="btn btn-sm" href="{{ '/archive/' | relative_url }}">All posts</a>
+    <a class="btn btn-sm" href="{{ '/categories/' | relative_url }}">Categories</a>
+  </div>
+</section>
 
 {% include archives/by-taxonomy.html taxonomy="Tags" items=site.tags %}
