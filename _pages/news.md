@@ -7,9 +7,8 @@ hide_title: true
 
 <section class="page-hero">
   <div class="page-hero-main">
-    <p class="eyebrow">Log</p>
     <h1>News</h1>
-    <p class="lead">Papers, talks, awards, and milestones from the lab and beyond.</p>
+    <p class="lead">Papers, talks, awards, and milestones.</p>
   </div>
 </section>
 
@@ -30,7 +29,7 @@ hide_title: true
       <div class="news-body">
         <span class="news-tag tag-conference">Symposium</span>
         <h3>Attended the Ultrahigh Field MRI Symposium</h3>
-        <p>A day at the Stark Neurosciences Research Institute among teams pushing &ge;7T MRI—preclinical diffusion, infant fMRI on clinical 7T, and mapping arterial pulsatility and CSF flow.</p>
+        <p>A day at the Stark Neurosciences Research Institute focused on &ge;7T MRI: preclinical diffusion, infant fMRI on clinical 7T, and mapping arterial pulsatility and CSF flow.</p>
       </div>
     </article>
 
@@ -39,7 +38,7 @@ hide_title: true
       <div class="news-body">
         <span class="news-tag tag-conference">Conference</span>
         <h3>Attended the CAIC Launch Conference at Purdue</h3>
-        <p>Two days at the Cognition, Agency &amp; Intelligence Center launch—and the "Cognitive Cousins" thesis that intelligence can emerge from systems structurally unlike us yet behave familiarly.</p>
+        <p>Two days at the Cognition, Agency &amp; Intelligence Center launch, including talks on "Cognitive Cousins" and intelligence emerging in systems structurally unlike biological brains.</p>
       </div>
     </article>
 
@@ -48,7 +47,7 @@ hide_title: true
       <div class="news-body">
         <span class="news-tag tag-paper">Paper</span>
         <h3>Posted <em>SuCor</em> as a preprint on arXiv</h3>
-        <p>Parameter-free, self-regularized optimal-transport susceptibility distortion correction for diffusion MRI—TOPUP-quality results in ~12 seconds on a single CPU core.</p>
+        <p>Parameter-free, self-regularized optimal-transport susceptibility distortion correction for diffusion MRI. Matches TOPUP quality in ~12 seconds on a single CPU core.</p>
       </div>
     </article>
 
@@ -80,7 +79,7 @@ hide_title: true
       <div class="news-body">
         <span class="news-tag tag-milestone">Research</span>
         <h3>Poster on mitigating catastrophic forgetting in LLMs</h3>
-        <p>Presented "Mitigation of Catastrophic Forgetting in Large Language Models" at Luddy—showing modest experience replay markedly stabilizes a fine-tuned LLaMA's prior reasoning.</p>
+        <p>Presented "Mitigation of Catastrophic Forgetting in Large Language Models" at Luddy, showing that modest experience replay stabilizes a fine-tuned LLaMA's prior reasoning.</p>
       </div>
     </article>
 
@@ -89,7 +88,7 @@ hide_title: true
       <div class="news-body">
         <span class="news-tag tag-milestone">Milestone</span>
         <h3>Passed PhD qualifying exams</h3>
-        <p>Officially a PhD candidate—coursework complete and cleared to focus full-time on medical imaging, physics, and AI.</p>
+        <p>Officially a PhD candidate. Coursework complete and cleared to focus full-time on medical imaging, physics, and AI.</p>
       </div>
     </article>
 
@@ -107,7 +106,7 @@ hide_title: true
       <div class="news-body">
         <span class="news-tag tag-award">Award</span>
         <h3>Jose Blakeley PhD Summer Research Award</h3>
-        <p>Funding to build generalizable AI models for brain MRI—unified representations transferring across parcellation, stroke detection, and segmentation.</p>
+        <p>Funding to build generalizable AI models for brain MRI with unified representations transferring across parcellation, stroke detection, and segmentation.</p>
       </div>
     </article>
 
@@ -157,7 +156,7 @@ hide_title: true
       <div class="news-body">
         <span class="news-tag tag-conference">Conference</span>
         <h3>Presented at ISMRM 2024, Singapore</h3>
-        <p>Presented fast susceptibility distortion correction via style transfer and nonrigid registration—awarded a Student Travel Grant (top 5% of presenters worldwide).</p>
+        <p>Presented fast susceptibility distortion correction via style transfer and nonrigid registration, and received a Student Travel Grant (top 5% of presenters worldwide).</p>
       </div>
     </article>
 

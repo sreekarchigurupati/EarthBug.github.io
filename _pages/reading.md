@@ -9,13 +9,12 @@ hide_title: true
 
 <section class="page-hero">
   <div class="page-hero-main">
-    <p class="eyebrow">Library · Synced from Hardcover</p>
     <h1>Reading</h1>
-    <p class="lead">What's open on the desk and what I've finished recently, synced automatically from <a href="https://hardcover.app" target="_blank" rel="noopener" style="color:var(--accent)">Hardcover</a>.</p>
+    <p class="lead">Books I'm currently reading and ones I've finished recently.</p>
   </div>
   {%- if reading.updated -%}
   <div class="page-hero-actions">
-    <span class="tag-pill">Synced {{ reading.updated | date: "%b %-d, %Y" }}</span>
+    <span class="tag-pill">Updated {{ reading.updated | date: "%b %-d, %Y" }}</span>
   </div>
   {%- endif -%}
 </section>

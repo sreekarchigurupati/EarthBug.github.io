@@ -6,39 +6,36 @@ pagination:
 
 <div class="shell">
   <section class="hero" id="top">
-    <p class="hero-kicker">PhD Candidate · Neuroscience &amp; Intelligent Systems</p>
-    <h1 class="hero-title">Neuroimaging, optimal transport, and brain-inspired AI.</h1>
-
-    <div class="hero-grid">
-      <div>
-        <p class="hero-lead">
-          I build fast physics-grounded algorithms for diffusion MRI and develop learning models informed by neuroscience—from 12-second susceptibility distortion correction to on-device tractography and clinical language systems.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="{{ '/projects/' | relative_url }}">Selected work →</a>
-          <a class="btn" href="{{ '/publications/' | relative_url }}">Publications</a>
-          <a class="btn" href="{{ '/cv/' | relative_url }}">CV</a>
-        </div>
+    <div class="hero-stage">
+      <p class="hero-kicker">Indiana University · Neuroscience &amp; AI</p>
+      <h1 class="hero-title">Closing the loop between brains &amp; machines.</h1>
+      <p class="hero-lead">
+        My work spans two sides of artificial intelligence: using AI to extract insight from neuroimaging data, and building learning models based on principles from neuroscience.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#work">Explore work ↓</a>
+        <a class="btn" href="{{ '/publications/' | relative_url }}">Publications</a>
+        <a class="btn" href="{{ '/cv/' | relative_url }}">Curriculum Vitae</a>
       </div>
+    </div>
 
-      <dl class="hero-specs">
-        <div class="hero-spec">
-          <dt>Affiliation</dt>
-          <dd><a href="https://grg.luddy.indiana.edu/team/sreekar_chigurupati.html" target="_blank" rel="noopener">Garyfallidis Research Group, Indiana University</a></dd>
-        </div>
-        <div class="hero-spec">
-          <dt>Now</dt>
-          <dd><a href="{{ '/now/' | relative_url }}">Language-guided tractography &amp; NeuroAI</a></dd>
-        </div>
-        <div class="hero-spec">
-          <dt>Location</dt>
-          <dd>Bloomington, Indiana</dd>
-        </div>
-        <div class="hero-spec">
-          <dt>Email</dt>
-          <dd><a href="mailto:chigurupatisreekar@gmail.com">chigurupatisreekar@gmail.com</a></dd>
-        </div>
-      </dl>
+    <div class="hero-hud">
+      <div class="hud-cell">
+        <span class="hud-label">Lab</span>
+        <span class="hud-val"><a href="https://grg.luddy.indiana.edu/team/sreekar_chigurupati.html" target="_blank" rel="noopener">Garyfallidis Research Group, IU</a></span>
+      </div>
+      <div class="hud-cell">
+        <span class="hud-label">Current Focus</span>
+        <span class="hud-val"><a href="{{ '/now/' | relative_url }}">Language-guided tractography &amp; NeuroAI</a></span>
+      </div>
+      <div class="hud-cell">
+        <span class="hud-label">Location</span>
+        <span class="hud-val">Bloomington, Indiana</span>
+      </div>
+      <div class="hud-cell">
+        <span class="hud-label">Email</span>
+        <span class="hud-val"><a href="mailto:chigurupatisreekar@gmail.com">chigurupatisreekar@gmail.com</a></span>
+      </div>
     </div>
   </section>
 
@@ -65,16 +62,14 @@ pagination:
   </section>
   {%- endif -%}
 
-  <section class="band">
-    <div class="closing-panel">
-      <div>
-        <h2>Get in touch</h2>
-        <p>Open to research collaborations in medical imaging, computational neuroscience, and machine learning systems.</p>
-      </div>
+  <section class="closing-panel">
+    <p class="closing-kicker">Contact</p>
+    <a class="closing-mail" href="mailto:chigurupatisreekar@gmail.com">chigurupatisreekar@gmail.com ↗</a>
+    <div class="closing-bar">
+      <p>Reach out about research collaborations, medical imaging, or early access to SuCor and BundleMind.</p>
       <div class="closing-actions">
-        <a class="btn btn-primary" href="mailto:chigurupatisreekar@gmail.com">chigurupatisreekar@gmail.com</a>
         <button type="button" class="btn" data-copy="chigurupatisreekar@gmail.com">Copy email</button>
-        <a class="btn" href="{{ '/contact/' | relative_url }}">All channels →</a>
+        <a class="btn" href="{{ '/contact/' | relative_url }}">All links →</a>
       </div>
     </div>
   </section>

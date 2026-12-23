@@ -17,7 +17,7 @@ title: BundleMind
     </div>
     <div class="bm-kick">Region-grounded pathway selection</div>
     <h1>Ask for a pathway.<br><span class="bm-grad">Get streamlines.</span></h1>
-    <p class="bm-lede">Pulling one white-matter pathway out of a whole-brain tractogram still means expert manual ROI placement or a hand-tuned, atlas-specific pipeline. BundleMind takes the question the way you'd say it and returns streamlines — anatomically grounded, on your own laptop.</p>
+    <p class="bm-lede">Pulling one white-matter pathway out of a whole-brain tractogram still means manual ROI placement or a hand-tuned, atlas-specific pipeline. BundleMind takes a plain-language query and returns anatomically grounded streamlines on your own laptop.</p>
     <div class="bm-cta">
       <a class="bm-btn bm-btn-primary" href="mailto:srchig@iu.edu?subject=BundleMind">Get in touch</a>
       <a class="bm-btn bm-btn-ghost" href="#flythrough">See it work ↓</a>
@@ -29,7 +29,7 @@ title: BundleMind
   <section class="bm-band reveal" id="flythrough">
     <div class="bm-head"><div class="bm-kick">Interactive · one tractogram, {{ d.segments | size }} queries</div>
       <h2>{{ d.segments | size }} questions, no manual ROIs.</h2>
-      <p>One continuous pass over the same {{ d.video.tractogram }}, holding on each selection as it lands. Every one of them came from the plain-language query shown with it — click a marker, or any question below, to jump there.</p></div>
+      <p>One continuous pass over the same {{ d.video.tractogram }}, holding on each selection as it lands. Every result came from the plain-language query shown with it. Click a marker or any question below to jump there.</p></div>
 
     <div id="bm-fly">
       <div class="bm-bleed">
@@ -68,7 +68,7 @@ title: BundleMind
         {% endfor %}
       </div>
     </div>
-    <noscript><p class="bm-note" style="margin-top:16px">Enable JavaScript to jump between queries — the clip plays through all {{ d.segments | size }} regardless.</p></noscript>
+    <noscript><p class="bm-note" style="margin-top:16px">Enable JavaScript to jump between queries. The clip plays through all {{ d.segments | size }} regardless.</p></noscript>
   </section>
 
   <!-- HOW IT WORKS -->
@@ -81,7 +81,7 @@ title: BundleMind
       <div class="bm-node">
         <div class="n">In</div>
         <h4>Free-form query</h4>
-        <p>Typed the way a neuroscientist, a student or a clinician would actually say it — no controlled vocabulary, no ROI painting.</p>
+        <p>Typed the way a neuroscientist, student, or clinician would say it, with no controlled vocabulary or ROI painting.</p>
       </div>
       <div class="bm-paths">
         <div class="bm-node alt">
@@ -98,13 +98,13 @@ title: BundleMind
       <div class="bm-node">
         <div class="n">Out</div>
         <h4>Grounded executor</h4>
-        <p>Cytoarchitectonic waypoint labels decide which streamlines actually belong — the same check whichever path produced the program.</p>
+        <p>Cytoarchitectonic waypoint labels decide which streamlines belong, using the same check regardless of which path produced the program.</p>
       </div>
     </div>
 
     <div class="bm-head" style="margin-top:52px"><div class="bm-kick">The contract</div>
       <h2>Language in, a small program out.</h2>
-      <p>One compact DSL sits between the language model and a deterministic geometric executor. It is the whole interface — everything the system can be asked is expressible in these terms.</p></div>
+      <p>One compact DSL sits between the language model and a deterministic geometric executor. Everything the system can be asked is expressible in these terms.</p></div>
     <div class="bm-vocab">
       {% for op in d.dsl_vocabulary %}<code>{{ op }}</code>{% endfor %}
     </div>
@@ -116,7 +116,7 @@ title: BundleMind
 
     <div class="bm-head" style="margin-top:52px"><div class="bm-kick">Grounding</div>
       <h2>Anatomy decides, not geometry alone.</h2>
-      <p>A streamline joins a bundle only when its waypoint labels overlap that bundle's endpoint signature — {{ d.grounding.rule }}. Cross-bundle continuations survive; spurious cortex-wide and wrong-hemisphere streamlines are dropped.</p></div>
+      <p>A streamline joins a bundle only when its waypoint labels overlap that bundle's endpoint signature ({{ d.grounding.rule }}). Cross-bundle continuations survive; spurious cortex-wide and wrong-hemisphere streamlines are dropped.</p></div>
     <div class="bm-ground">
       {% for r in d.grounding.rows %}
       <div class="row">
@@ -132,7 +132,7 @@ title: BundleMind
   <section class="bm-band reveal" id="results">
     <div class="bm-head"><div class="bm-kick">On-device benchmark · {{ d.benchmark.n_queries }} queries</div>
       <h2>+{{ d.benchmark.headline_pct }}% overall F1.</h2>
-      <p>Matched run on the same {{ d.benchmark.n_queries }}-query benchmark. Constraining generation to the schema and grounding region names before generation is what moves the numbers — most of the gain lands on the hardest categories.</p></div>
+      <p>Matched run on the same {{ d.benchmark.n_queries }}-query benchmark. Constraining generation to the schema and grounding region names beforehand drives most of the gain, especially on the hardest categories.</p></div>
     <div class="bm-legend">
       <span><i></i>baseline</span><span><i class="hi"></i>BundleMind</span>
     </div>
@@ -155,7 +155,7 @@ title: BundleMind
     </div>
     <div class="bm-chips">
       <span class="bm-chip">~{{ d.benchmark.latency_s }}s per query after warmup</span>
-      <span class="bm-chip">runs fully local — no cloud, no GPU cluster</span>
+      <span class="bm-chip">runs locally (no cloud, no GPU cluster)</span>
       <span class="bm-chip">data never leaves the device</span>
     </div>
   </section>

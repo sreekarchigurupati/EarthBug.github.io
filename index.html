@@ -4,82 +4,117 @@ pagination:
   enabled: true
 ---
 
-<section class="band">
+<section class="band band--flush" id="work">
   <div class="band-head">
-    <h2>Selected builds</h2>
-    <a class="band-link" href="{{ '/projects/' | relative_url }}">All 9 projects →</a>
+    <h2>Selected work</h2>
+    <a class="band-link" href="{{ '/projects/' | relative_url }}">All projects →</a>
   </div>
 
-  <div class="showcase-grid">
-    <a class="showcase-card" href="{{ '/sucor/' | relative_url }}">
-      <div class="showcase-media showcase-media--contain">
-        <span class="showcase-badge">arXiv 2026 · dMRI</span>
-        <img src="{{ '/assets/sucor/img/proof/corrected.webp' | relative_url }}" alt="SuCor diffusion MRI susceptibility distortion correction output" loading="eager">
-      </div>
-      <div class="showcase-body">
-        <div class="showcase-head">
-          <h3 class="showcase-title">SuCor</h3>
-          <span class="showcase-arrow" aria-hidden="true">↗</span>
+  <div class="spread-stack">
+    <article class="spread">
+      <a class="spread-media wipe-stage" data-wipe href="{{ '/sucor/' | relative_url }}" aria-label="SuCor interactive MRI distortion correction showcase. Move pointer to compare distorted and corrected brain">
+        <img src="{{ '/assets/sucor/img/proof/distorted.webp' | relative_url }}" alt="Distorted diffusion MRI brain slice">
+        <img class="wipe-after" src="{{ '/assets/sucor/img/proof/corrected.webp' | relative_url }}" alt="SuCor corrected diffusion MRI brain slice">
+        <span class="wipe-rule" aria-hidden="true"></span>
+        <span class="wipe-label wipe-label--l">Distorted</span>
+        <span class="wipe-label wipe-label--r">SuCor</span>
+      </a>
+      <div class="spread-info">
+        <div class="spread-index">
+          <span>SuCor</span>
+          <span>Optimal Transport · MRI</span>
         </div>
-        <p class="showcase-desc">Parameter-free optimal-transport susceptibility distortion correction for diffusion and functional MRI—matching FSL TOPUP in ~12 seconds on a single CPU core.</p>
-        <div class="showcase-tags">
-          <span class="tag-pill">Optimal Transport</span>
-          <span class="tag-pill">MRI</span>
-          <span class="tag-pill">Interactive Demo</span>
+        <h3 class="spread-title"><a href="{{ '/sucor/' | relative_url }}">Undistort EPI in seconds.</a></h3>
+        <p class="spread-desc">Closed-form optimal transport turns an opposite-PE b0 pair into an undistorted image and B0 fieldmap without slow iterative registration.</p>
+        <div class="spread-metrics">
+          <div>
+            <span class="spread-metric-k">Runtime</span>
+            <span class="spread-metric-v">~12s single CPU core</span>
+          </div>
+          <div>
+            <span class="spread-metric-k">Publication</span>
+            <span class="spread-metric-v">arXiv 2603.16758 (2026)</span>
+          </div>
+        </div>
+        <div class="spread-cta">
+          <a class="btn btn-primary" href="{{ '/sucor/' | relative_url }}">Open MRI viewer →</a>
+          <a class="btn" href="https://arxiv.org/abs/2603.16758" target="_blank" rel="noopener">Paper ↗</a>
         </div>
       </div>
-    </a>
+    </article>
 
-    <a class="showcase-card" href="{{ '/bundlemind/' | relative_url }}">
-      <div class="showcase-media">
-        <span class="showcase-badge">BRAIN 2026 · On-Device</span>
-        <img src="{{ '/assets/bundlemind/poster.webp' | relative_url }}" alt="BundleMind natural-language white-matter tractography viewer" loading="eager">
-      </div>
-      <div class="showcase-body">
-        <div class="showcase-head">
-          <h3 class="showcase-title">BundleMind</h3>
-          <span class="showcase-arrow" aria-hidden="true">↗</span>
+    <article class="spread spread--reverse">
+      <a class="spread-media" href="{{ '/bundlemind/' | relative_url }}" aria-label="BundleMind white-matter tractography showcase">
+        <span class="spread-media-tag">BRAIN 2026 · On-Device</span>
+        <video data-ambient-video muted loop playsinline preload="metadata" poster="{{ '/assets/bundlemind/poster.webp' | relative_url }}">
+          <source src="{{ '/assets/bundlemind/demo.mp4' | relative_url }}" type="video/mp4">
+        </video>
+      </a>
+      <div class="spread-info">
+        <div class="spread-index">
+          <span>BundleMind</span>
+          <span>Tractography · Local LLM</span>
         </div>
-        <p class="showcase-desc">Natural-language white-matter tractography selection running fully locally: ask for an anatomical pathway and render grounded streamlines without manual ROIs.</p>
-        <div class="showcase-tags">
-          <span class="tag-pill">Tractography</span>
-          <span class="tag-pill">Local LLM</span>
-          <span class="tag-pill">DIPY / FURY</span>
+        <h3 class="spread-title"><a href="{{ '/bundlemind/' | relative_url }}">Ask for a pathway, get streamlines.</a></h3>
+        <p class="spread-desc">An on-device language interface for whole-brain tractograms. Describe an anatomical pathway in plain English and get grounded white-matter bundles with no manual ROIs.</p>
+        <div class="spread-metrics">
+          <div>
+            <span class="spread-metric-k">Execution</span>
+            <span class="spread-metric-v">100% local · no cloud</span>
+          </div>
+          <div>
+            <span class="spread-metric-k">Venue</span>
+            <span class="spread-metric-v">NIH BRAIN Initiative 2026</span>
+          </div>
+        </div>
+        <div class="spread-cta">
+          <a class="btn btn-primary" href="{{ '/bundlemind/' | relative_url }}">Explore flythrough →</a>
         </div>
       </div>
-    </a>
+    </article>
 
-    <a class="showcase-card" href="{{ '/clairvoyant/' | relative_url }}">
-      <div class="showcase-media">
-        <span class="showcase-badge">v0.2.0 · Open Source</span>
-        <img src="{{ '/assets/clairvoyant/demo-poster.jpg' | relative_url }}" alt="Clairvoyant streaming a Claude Code session onto smart glasses" loading="eager">
-      </div>
-      <div class="showcase-body">
-        <div class="showcase-head">
-          <h3 class="showcase-title">Clairvoyant</h3>
-          <span class="showcase-arrow" aria-hidden="true">↗</span>
+    <article class="spread">
+      <a class="spread-media" href="{{ '/clairvoyant/' | relative_url }}" aria-label="Clairvoyant smart-glasses Claude Code relay showcase">
+        <span class="spread-media-tag">v0.2.0 · Open Source</span>
+        <video data-ambient-video muted loop playsinline preload="metadata" poster="{{ '/assets/clairvoyant/demo-poster.jpg' | relative_url }}">
+          <source src="{{ '/assets/clairvoyant/demo.mp4' | relative_url }}" type="video/mp4">
+        </video>
+      </a>
+      <div class="spread-info">
+        <div class="spread-index">
+          <span>Clairvoyant</span>
+          <span>Android · Smart Glasses</span>
         </div>
-        <p class="showcase-desc">Monitor and approve Claude Code tool permissions from smart glasses over a local LAN relay or Tailscale Funnel, while keeping credentials on your host.</p>
-        <div class="showcase-tags">
-          <span class="tag-pill">Android</span>
-          <span class="tag-pill">TypeScript</span>
-          <span class="tag-pill">Smart Glasses</span>
+        <h3 class="spread-title"><a href="{{ '/clairvoyant/' | relative_url }}">Approve Claude Code with a glance.</a></h3>
+        <p class="spread-desc">Streams live Claude Code sessions to smart glasses over a local LAN relay or Tailscale Funnel. Approve or deny tool permissions without moving your Claude credentials off your machine.</p>
+        <div class="spread-metrics">
+          <div>
+            <span class="spread-metric-k">Architecture</span>
+            <span class="spread-metric-v">Host relay + Rokid APK</span>
+          </div>
+          <div>
+            <span class="spread-metric-k">Release</span>
+            <span class="spread-metric-v">v0.2.0 · npm + MIT</span>
+          </div>
+        </div>
+        <div class="spread-cta">
+          <a class="btn btn-primary" href="{{ '/clairvoyant/' | relative_url }}">View project →</a>
+          <a class="btn" href="https://github.com/sreekarchigurupati/clairvoyant" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </div>
-    </a>
+    </article>
   </div>
 </section>
 
 <section class="band">
   <div class="band-head">
-    <h2>Research &amp; engineering</h2>
-    <span class="band-meta">Neuroscience × Machine Learning</span>
+    <h2>Research</h2>
   </div>
 
   <div class="research-grid">
     <div>
       <p class="research-bio">
-        Most days I work between brain imaging physics and deep learning—turning raw diffusion MRI volumes into clean geometry, accelerating optimization with CUDA and Cython, and testing how neuroscience principles can make AI models generalize and remember better.
+        My research sits between MRI physics and machine learning. I work on distortion correction and tractography for diffusion MRI, write fast Python/Cython/CUDA code for imaging pipelines, and study how ideas from neuroscience can improve generalization and memory in AI models.
       </p>
       <div class="stack-groups">
         <div class="stack-row">
@@ -98,21 +133,21 @@ pagination:
     </div>
 
     <div class="pillar-grid">
-      <div class="pillar-card">
+      <div class="pillar-card" data-spotlight>
         <h3>Medical imaging AI</h3>
-        <p>Susceptibility distortion correction and nonrigid registration for diffusion MRI—combining optimal transport, style transfer, and fast native kernels.</p>
+        <p>Susceptibility distortion correction and nonrigid registration for diffusion MRI using optimal transport, style transfer, and native kernels.</p>
       </div>
-      <div class="pillar-card">
+      <div class="pillar-card" data-spotlight>
         <h3>Clinical &amp; scientific LLMs</h3>
-        <p>Extracting genomic phenotypes from clinical notes with retrieval-augmented BERT and Llama pipelines, plus experience replay to reduce catastrophic forgetting.</p>
+        <p>Extracting genomic phenotypes from clinical notes with retrieval-augmented BERT and Llama pipelines, plus experience replay to limit catastrophic forgetting.</p>
       </div>
-      <div class="pillar-card">
+      <div class="pillar-card" data-spotlight>
         <h3>Generative &amp; optimization</h3>
-        <p>CycleGANs, VAEs, and diffusion models for synthetic medical imaging, alongside parameter-free optimization methods that trade hours for seconds.</p>
+        <p>CycleGANs, VAEs, and diffusion models for synthetic medical imaging, alongside faster optimization methods for preprocessing.</p>
       </div>
-      <div class="pillar-card">
-        <h3>Off the clock</h3>
-        <p>Photography, food worth traveling for, Indian classical fusion on repeat, and a running <a href="{{ '/reading/' | relative_url }}" style="color:var(--accent)">reading shelf</a> synced from Hardcover.</p>
+      <div class="pillar-card" data-spotlight>
+        <h3>Outside the lab</h3>
+        <p>Photography, food, Indian classical fusion, and a running <a href="{{ '/reading/' | relative_url }}" style="color:var(--accent)">reading list</a>.</p>
       </div>
     </div>
   </div>
@@ -125,12 +160,12 @@ pagination:
   </div>
 
   <div class="pub-list">
-    <article class="pub-card">
+    <article class="pub-card" data-spotlight>
       <div>
         <span class="pub-venue-badge">arXiv Preprint · 2026</span>
         <h3 class="pub-title">SuCor: Susceptibility Distortion Correction via Parameter-Free and Self-Regularized Optimal Transport</h3>
         <p class="pub-authors"><strong>S. Chigurupati</strong>, E. Garyfallidis</p>
-        <p class="pub-summary">Parameter-free optimal-transport distortion correction for diffusion MRI—matching FSL TOPUP accuracy in ~12 seconds on a single CPU core.</p>
+        <p class="pub-summary">Parameter-free optimal-transport distortion correction for diffusion MRI. Matches FSL TOPUP accuracy in ~12 seconds on a single CPU core.</p>
       </div>
       <div class="pub-links">
         <a href="https://arxiv.org/pdf/2603.16758" target="_blank" rel="noopener">PDF</a>
@@ -139,7 +174,7 @@ pagination:
       </div>
     </article>
 
-    <article class="pub-card">
+    <article class="pub-card" data-spotlight>
       <div>
         <span class="pub-venue-badge pub-venue-badge--nature">Nature · 2026</span>
         <h3 class="pub-title">Humanity's Last Exam: A benchmark of expert-level academic questions to assess AI capabilities</h3>
@@ -160,7 +195,6 @@ pagination:
     <img src="{{ '/assets/cover.jpg' | relative_url }}" alt="Gandikota gorge in Andhra Pradesh at dusk" loading="lazy">
     <figcaption>
       <span>Gandikota, Andhra Pradesh</span>
-      <span>14.8149°N, 78.2863°E</span>
     </figcaption>
   </figure>
 </section>

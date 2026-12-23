@@ -7,7 +7,6 @@ hide_title: true
 
 <section class="page-hero">
   <div class="page-hero-main">
-    <p class="eyebrow">Academic &amp; Engineering Record</p>
     <h1>Curriculum Vitae</h1>
     <p class="lead">Sreekar Chigurupati · PhD Candidate in Neuroscience &amp; Intelligent Systems Engineering, Indiana University.</p>
   </div>

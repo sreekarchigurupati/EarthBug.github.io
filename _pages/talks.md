@@ -7,7 +7,6 @@ hide_title: true
 
 <section class="page-hero">
   <div class="page-hero-main">
-    <p class="eyebrow">Speaking &amp; Workshops</p>
     <h1>Talks</h1>
     <p class="lead">Conference presentations, DIPY workshop sessions, and reading-group lectures.</p>
   </div>

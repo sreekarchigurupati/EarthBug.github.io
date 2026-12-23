@@ -7,9 +7,8 @@ hide_title: true
 
 <section class="page-hero">
   <div class="page-hero-main">
-    <p class="eyebrow">Snapshots</p>
     <h1>Gallery</h1>
-    <p class="lead">Moments from the lab, Bloomington, and the field. Click any photograph to inspect full-screen.</p>
+    <p class="lead">Photos from the lab and Bloomington. Click any photo to view full size.</p>
   </div>
 </section>
 

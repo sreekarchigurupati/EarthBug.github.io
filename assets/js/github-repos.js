@@ -52,11 +52,16 @@
         return r.json();
       })
       .then(function (data) {
+        var oneYearAgo = Date.now() - 365 * 24 * 60 * 60 * 1000;
         var filtered = data
-          .filter(function (r) { return !r.fork && !r.archived && !r.private; })
+          .filter(function (r) {
+            if (r.fork || r.archived || r.private) return false;
+            var ts = new Date(r.pushed_at || r.updated_at).getTime();
+            return !isNaN(ts) && ts >= oneYearAgo;
+          })
           .slice(0, limit);
         if (!filtered.length) {
-          mount.innerHTML = '<p class="gh-status">No public repos found for <code>' + esc(user) + '</code>.</p>';
+          mount.innerHTML = '<p class="gh-status">No public repos updated in the last year for <code>' + esc(user) + '</code>.</p>';
           return;
         }
         render(filtered, mount);

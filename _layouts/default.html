@@ -6,11 +6,12 @@ layout: compress
 <html lang="{{ page.lang | default: site.lang | default: 'en' }}">
 {%- include head.html -%}
 
-<body>
+<body{% if page.layout == 'home' %} class="is-home"{% endif %}>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <canvas class="ambient-field" id="ambient-field" aria-hidden="true"></canvas>
   <div class="ambient-vignette" aria-hidden="true"></div>
+  <div class="ambient-grain" aria-hidden="true"></div>
 
   {%- include header.html -%}
 
@@ -20,10 +21,12 @@ layout: compress
 
   {%- include footer.html -%}
 
-  <script src="{{ '/assets/js/tract-field.js' | relative_url }}" defer></script>
-  <script src="{{ '/assets/js/header.js' | relative_url }}" defer></script>
-  <script src="{{ '/assets/js/github-repos.js' | relative_url }}" defer></script>
-  <script src="{{ '/assets/js/blog.js' | relative_url }}" defer></script>
-  <script src="{{ '/assets/js/gallery-lightbox.js' | relative_url }}" defer></script>
+  {%- assign asset_v = site.time | date: '%s' -%}
+  <script src="{{ '/assets/js/tract-field.js' | relative_url }}?v={{ asset_v }}" defer></script>
+  <script src="{{ '/assets/js/header.js' | relative_url }}?v={{ asset_v }}" defer></script>
+  <script src="{{ '/assets/js/github-repos.js' | relative_url }}?v={{ asset_v }}" defer></script>
+  <script src="{{ '/assets/js/blog.js' | relative_url }}?v={{ asset_v }}" defer></script>
+  <script src="{{ '/assets/js/footnotes.js' | relative_url }}?v={{ asset_v }}" defer></script>
+  <script src="{{ '/assets/js/gallery-lightbox.js' | relative_url }}?v={{ asset_v }}" defer></script>
 </body>
 </html>

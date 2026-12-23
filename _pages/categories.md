@@ -7,7 +7,6 @@ hide_title: true
 
 <section class="page-hero">
   <div class="page-hero-main">
-    <p class="eyebrow">Blog Index</p>
     <h1>Categories</h1>
     <p class="lead">Posts grouped by category.</p>
   </div>

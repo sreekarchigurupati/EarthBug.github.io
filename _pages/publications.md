@@ -7,7 +7,6 @@ hide_title: true
 
 <section class="page-hero">
   <div class="page-hero-main">
-    <p class="eyebrow">Academic Record</p>
     <h1>Publications</h1>
     <p class="lead">Peer-reviewed articles, preprints, and conference abstracts in medical imaging and AI.</p>
   </div>
@@ -20,12 +19,12 @@ hide_title: true
 <section class="pub-year-group">
   <h2 class="pub-year">2026</h2>
   <div class="pub-list">
-    <article class="pub-card">
+    <article class="pub-card" data-spotlight>
       <div>
         <span class="pub-venue-badge">arXiv Preprint · 2603.16758</span>
         <h3 class="pub-title">SuCor: Susceptibility Distortion Correction via Parameter-Free and Self-Regularized Optimal Transport</h3>
         <p class="pub-authors"><strong>S. Chigurupati</strong>, E. Garyfallidis</p>
-        <p class="pub-summary">Distortion correction for diffusion MRI via optimal transport with automatic, parameter-free regularization—outperforms FSL TOPUP in ~12&nbsp;s on a single CPU core.</p>
+        <p class="pub-summary">Distortion correction for diffusion MRI via optimal transport with automatic, parameter-free regularization. Outperforms FSL TOPUP in ~12&nbsp;s on a single CPU core.</p>
       </div>
       <div class="pub-links">
         <a href="https://arxiv.org/pdf/2603.16758" target="_blank" rel="noopener">PDF</a>
@@ -34,7 +33,7 @@ hide_title: true
       </div>
     </article>
 
-    <article class="pub-card">
+    <article class="pub-card" data-spotlight>
       <div>
         <span class="pub-venue-badge pub-venue-badge--nature">Nature · Vol. 649, pp. 1139–1146</span>
         <h3 class="pub-title">Humanity's Last Exam: A benchmark of expert-level academic questions to assess AI capabilities</h3>
@@ -53,7 +52,7 @@ hide_title: true
 <section class="pub-year-group">
   <h2 class="pub-year">2024</h2>
   <div class="pub-list">
-    <article class="pub-card">
+    <article class="pub-card" data-spotlight>
       <div>
         <span class="pub-venue-badge pub-venue-badge--conf">ISMRM 2024 · Singapore · Abstract #2429</span>
         <h3 class="pub-title">Fast susceptibility distortion correction for diffusion MRI using style transfer and nonrigid registration</h3>

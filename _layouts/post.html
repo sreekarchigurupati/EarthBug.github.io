@@ -3,35 +3,53 @@ layout: default
 ---
 {%- include progress-bar.html -%}
 
-<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
-  <a class="post-back" href="{{ '/archive/' | relative_url }}">← All writing</a>
-
-  <header class="post-header">
+<article class="post-shell h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="post-hero">
+    <a class="post-back" href="{{ '/archive/' | relative_url }}">← All writing</a>
     <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
-    <p class="post-meta">
-      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        {{ page.date | date: date_format }}
-      </time>
-      {%- if page.author -%}
-        <span>· <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author | escape }}</span></span></span>
-      {%- endif -%}
-      <span>· {% include read-time.html %} read</span>
-    </p>
-    {%- if page.categories.size > 0 or page.tags.size > 0 -%}
-    <div class="post-tags">
-      {%- for cat in page.categories -%}
-        <span class="chip chip-cat">{{ cat }}</span>
-      {%- endfor -%}
-      {%- for tag in page.tags -%}
-        <a class="chip chip-tag" href="/tag/{{ tag | slugify }}/">{{ tag }}</a>
-      {%- endfor -%}
-    </div>
+    {%- if page.description -%}
+      <p class="post-lead">{{ page.description | strip_html | escape }}</p>
     {%- endif -%}
+    <div class="post-meta-bar">
+      <div class="post-meta">
+        <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+          {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+          {{ page.date | date: date_format }}
+        </time>
+        {%- if page.author -%}
+          <span>· <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author | escape }}</span></span></span>
+        {%- endif -%}
+        <span>· {% include read-time.html %} read</span>
+      </div>
+      {%- if page.categories.size > 0 or page.tags.size > 0 -%}
+      <div class="post-tags">
+        {%- for cat in page.categories -%}
+          <span class="chip chip-cat">{{ cat }}</span>
+        {%- endfor -%}
+        {%- for tag in page.tags -%}
+          <a class="chip chip-tag" href="/tag/{{ tag | slugify }}/">{{ tag }}</a>
+        {%- endfor -%}
+      </div>
+      {%- endif -%}
+    </div>
   </header>
 
-  <div class="post-body e-content" itemprop="articleBody">
-    {{ content }}
+  <div class="post-layout">
+    <aside class="post-rail" aria-label="Article contents">
+      <nav class="post-toc" id="post-toc" hidden>
+        <p class="post-toc-head">On this page</p>
+        <ol class="post-toc-list" id="post-toc-list"></ol>
+      </nav>
+      <div class="post-rail-actions">
+        <button type="button" class="copy-btn" data-copy-url>Copy link</button>
+      </div>
+    </aside>
+
+    <div class="post-body e-content" itemprop="articleBody">
+      {{ content }}
+    </div>
+
+    <aside class="post-sidenotes" id="post-sidenotes" aria-label="Sidenotes"></aside>
   </div>
 
   {%- if site.disqus.shortname -%}

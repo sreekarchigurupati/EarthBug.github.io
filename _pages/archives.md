@@ -7,7 +7,6 @@ hide_title: true
 
 <section class="page-hero">
   <div class="page-hero-main">
-    <p class="eyebrow">Writing</p>
     <h1>Blog</h1>
     <p class="lead">Engineering notes, project write-ups, and travelogues.</p>
   </div>

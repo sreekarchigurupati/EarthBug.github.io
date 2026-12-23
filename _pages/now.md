@@ -9,9 +9,8 @@ hide_title: true
 
 <section class="page-hero">
   <div class="page-hero-main">
-    <p class="eyebrow">Current Focus</p>
     <h1>Now</h1>
-    <p class="lead">What I'm working on, reading, and paying attention to right now.</p>
+    <p class="lead">What I'm working on, reading, and paying attention to.</p>
   </div>
   <div class="page-hero-actions">
     <span class="tag-pill">Updated {{ site.time | date: "%B %Y" }}</span>
@@ -21,14 +20,13 @@ hide_title: true
 <section class="band band--flush">
   <div class="now-grid">
     <div class="now-prose">
-      <p>Deep in <strong>language models for tractography</strong>—building on-device systems that turn natural-language anatomical queries into grounded white-matter streamlines.</p>
-      <p>On the side, <strong>TA'ing a graduate medical imaging course</strong>, writing up notes on projects as they ship, and refining this site into a cleaner record of research and builds.</p>
-      <p>Preparing for a summer internship at a stealth AI startup developing <strong>alternatives to LLMs grounded in neuroscientific principles</strong>.</p>
+      <p>Working on <strong>language models for tractography</strong>, building on-device systems that turn plain-language anatomical queries into grounded white-matter streamlines.</p>
+      <p>Also TA'ing a graduate medical imaging course and writing up notes on projects as they wrap up.</p>
+      <p>Starting to think about <strong>what comes next after the PhD</strong>. Always glad to talk with academic labs and industry research teams working on neuroimaging, medical AI, or brain-inspired models.</p>
     </div>
 
     <aside class="now-panel">
-      <p class="now-panel-head">Current snapshot</p>
-      <div class="now-row">
+      <div class="now-row" style="border-top:0;padding-top:0">
         <span class="k">Reading</span>
         <span class="v">
           {%- if reading.current and reading.current.size > 0 -%}
@@ -42,7 +40,7 @@ hide_title: true
       </div>
       <div class="now-row">
         <span class="k">Listening</span>
-        <span class="v">A.R. Rahman — Kannae Kanmaniye</span>
+        <span class="v">A.R. Rahman, Kannae Kanmaniye</span>
       </div>
       <div class="now-row">
         <span class="k">Training</span>
