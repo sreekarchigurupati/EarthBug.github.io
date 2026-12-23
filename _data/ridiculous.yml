@@ -1,0 +1,28 @@
+# Add new entries at the top. Each item supports:
+#   title      - short headline
+#   date       - YYYY-MM-DD (optional)
+#   fixed      - true or false (defaults to false)
+#   fixed_date - YYYY-MM-DD when it was fixed (optional)
+#   tags       - list of short labels, e.g. [macOS, Outlook] (optional)
+#   keys       - list of keycaps to display, e.g. [Ctrl, ⌘, F] (optional)
+#   note       - short explanation (Markdown supported)
+#   url        - optional reference link
+
+- title: "No way to get support for a Google Scholar shadowban"
+  date: 2026-12-23
+  fixed: false
+  tags: [Google Scholar, Academia]
+  note: >-
+    Google Scholar is the most influential research index in academia, yet if your
+    profile or papers get shadowbanned there is no support channel, appeal process,
+    or human to contact.
+
+- title: "Shortcut jacking: Outlook on Safari binds Ctrl + Cmd + F to Find"
+  date: 2026-12-23
+  fixed: false
+  tags: [macOS, Safari, Outlook]
+  keys: [Ctrl, "⌘", F]
+  note: >-
+    On macOS, `Ctrl + Cmd + F` is the system-wide shortcut to toggle full screen.
+    When Outlook is open in Safari, it intercepts the shortcut and jumps to Find
+    instead, even though `Cmd + F` already exists.
