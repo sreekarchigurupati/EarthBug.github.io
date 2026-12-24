@@ -40,7 +40,7 @@ hide_title: true
       </div>
       <div class="now-row">
         <span class="k">Listening</span>
-        <span class="v">A.R. Rahman, Kannae Kanmaniye</span>
+        <span class="v">Asainthadum Mayil</span>
       </div>
       <div class="now-row">
         <span class="k">Training</span>
@@ -52,7 +52,7 @@ hide_title: true
       </div>
       <div class="now-row">
         <span class="k">Coffee</span>
-        <span class="v">The Brothers Karamelzov latte</span>
+        <span class="v">Cardamom jaggery latte</span>
       </div>
       <div class="now-row">
         <span class="k">Location</span>
