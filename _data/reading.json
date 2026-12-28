@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "current": [
     {
       "title": "A Brief History of Intelligence: Evolution, AI, and the Five Breakthroughs That Made Our Brains",
@@ -40,6 +40,42 @@
       "cover": "https://assets.hardcover.app/edition/12626703/40fbe4c8-83e7-4ebe-9878-f5b6a1be5bf1.jpg",
       "url": "https://hardcover.app/books/on-the-shortness-of-life",
       "finished": "2026-09-16"
+    },
+    {
+      "title": "God on the Hill: Temple Poems from Tirupati",
+      "authors": "Annamayya, Velcheru Narayana Rao, David Shulman",
+      "cover": "https://assets.hardcover.app/edition/32078767/6ea21e4c4760ca4ab9b5aedd53526d9092c74708.jpeg",
+      "url": "https://hardcover.app/books/god-on-the-hill"
+    },
+    {
+      "title": "I Am a Strange Loop",
+      "authors": "Douglas R. Hofstadter",
+      "cover": "https://assets.hardcover.app/external_data/4285947/13eceec86d81152a479036cb1618728dbfea3380.jpeg",
+      "url": "https://hardcover.app/books/i-am-a-strange-loop"
+    },
+    {
+      "title": "Gödel, Escher, Bach: An Eternal Golden Braid",
+      "authors": "Douglas R. Hofstadter",
+      "cover": "https://assets.hardcover.app/edition/22663225/dfb1d29ebf5af78f4db7aaa45f70092cf8b6d4b0.jpeg",
+      "url": "https://hardcover.app/books/godel-escher-bach"
+    },
+    {
+      "title": "The Last Question",
+      "authors": "Isaac Asimov",
+      "cover": "https://assets.hardcover.app/editions/30436348/6b8925e8-5148-4b6c-9e5d-3fc26068a49b-thelastq.png",
+      "url": "https://hardcover.app/books/the-last-question"
+    },
+    {
+      "title": "Black Beauty",
+      "authors": "Anna Sewell",
+      "cover": "https://assets.hardcover.app/external_data/4230575/06e87d7d4d34ab52f94028cc99d72a2cda7ec66d.jpeg",
+      "url": "https://hardcover.app/books/black-beauty"
+    },
+    {
+      "title": "Who Moved My Cheese?",
+      "authors": "Spencer Johnson",
+      "cover": "https://assets.hardcover.app/edition/18331445/d4a89b46d2764595359f7b685e503572e77d0717.jpeg",
+      "url": "https://hardcover.app/books/who-moved-my-cheese"
     }
   ],
   "owned": [
