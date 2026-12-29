@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "current": [
     {
       "title": "A Brief History of Intelligence: Evolution, AI, and the Five Breakthroughs That Made Our Brains",
@@ -40,6 +40,19 @@
       "cover": "https://assets.hardcover.app/edition/12626703/40fbe4c8-83e7-4ebe-9878-f5b6a1be5bf1.jpg",
       "url": "https://hardcover.app/books/on-the-shortness-of-life",
       "finished": "2026-09-16"
+    },
+    {
+      "title": "White Nights",
+      "authors": "Fyodor Dostoevsky, Constance Garnett",
+      "cover": "https://assets.hardcover.app/external_data/4200304/61369e3c5c978d2ede4e215cfaba582cc7961024.jpeg",
+      "url": "https://hardcover.app/books/white-nights",
+      "finished": "2026-01-01"
+    },
+    {
+      "title": "The Complete Sherlock Holmes",
+      "authors": "Arthur Conan Doyle",
+      "cover": "https://assets.hardcover.app/external_data/4241083/e136803c5ce448618bc07210b1f17cae39a275d0.jpeg",
+      "url": "https://hardcover.app/books/the-complete-sherlock-holmes"
     },
     {
       "title": "God on the Hill: Temple Poems from Tirupati",
